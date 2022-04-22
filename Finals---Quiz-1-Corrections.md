@@ -1,3 +1,9 @@
+
+<img width="919" alt="question" src="https://user-images.githubusercontent.com/89225474/164787299-cb2b5103-6fe6-4b9e-a7c1-0089758bcbb1.png">
+<br>
+
+
+
 | Question | My Answer | Correct Answer | Reason | 
 |:----|:----|:----|:----|
 |<img width="762" alt="question" src="https://user-images.githubusercontent.com/89225474/164311382-a9cce113-56e9-44d7-8ff6-72bd4ead6fc6.png">|  B   |   A   |   B is incorrect since storing information about the calls is not as much of a privacy concern as would storing personal information would be.  |
